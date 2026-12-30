@@ -2579,6 +2579,7 @@ div[id] {
   z-index: 1000;
   display: flex;
   align-items: center;
+  align-items: safe center;
   justify-content: center;
   padding: 22px;
 }
@@ -2598,6 +2599,7 @@ div[id] {
   max-height: calc(100vh - 44px);
   max-height: calc(100dvh - 44px);
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
   border: 1px solid rgba(232, 197, 144, 0.34);
   border-radius: 6px;

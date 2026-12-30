@@ -895,6 +895,7 @@ export default function OrderStudio() {
             <motion.div
               ref={dialogRef}
               className="modal__dialog"
+              data-lenis-prevent
               role="dialog"
               aria-modal="true"
               aria-labelledby="review-title"
@@ -1044,6 +1045,7 @@ export default function OrderStudio() {
             <motion.div className="modal__backdrop" onClick={() => setDesignConfirmOpen(false)} aria-hidden="true" />
             <motion.div
               className="modal__dialog"
+              data-lenis-prevent
               role="dialog"
               aria-modal="true"
               aria-labelledby="design-confirm-title"
