@@ -1,6 +1,13 @@
 export const translations = {
   en: {
+    seo: {
+      title: 'Athar | أثر — Custom Hoodies in Damascus, Syria',
+      description: 'Athar | أثر makes custom hoodies in Damascus, Syria. Pick from 27 colours, add your own text, logo or artwork, and order on WhatsApp. Sizes S–XXL.',
+      ogTitle: 'Athar | أثر — Your piece, your story.',
+      ogDescription: 'Custom hoodies, made personal in Damascus. Pick from 27 colours, add your design, and order on WhatsApp.',
+    },
     nav: {
+      mainAria: 'Main navigation',
       links: [
         { label: 'The craft', href: '#craft' },
         { label: 'How it works', href: '#process' },
@@ -157,7 +164,40 @@ export const translations = {
       },
       skip: 'Skip to the order studio',
     },
+    faq: {
+      eyebrow: 'Questions',
+      note: 'Straight answers',
+      title: 'Everything you need to know.',
+      intro: 'Quick answers about ordering, colours, designs, sizes and delivery from Athar in Damascus.',
+      items: [
+        {
+          q: 'How do I order a custom hoodie from Athar?',
+          a: 'Choose one of 27 colours in the order studio, upload your design, add your name, WhatsApp number and size, then review your order and send it to Athar on WhatsApp. If you have no design, you can order with the Athar logo instead.',
+        },
+        {
+          q: 'Where does Athar make and deliver hoodies?',
+          a: 'Athar is based in Damascus, Syria. Each hoodie is made to order in Damascus, and delivery is arranged with you on WhatsApp.',
+        },
+        {
+          q: 'How many hoodie colours does Athar offer?',
+          a: 'Athar offers 27 hoodie colours, from Ivory and Mist Grey to Midnight Navy, Wine, Tangerine and Emerald. Every colour is shown in the order studio.',
+        },
+        {
+          q: 'What designs can I put on my Athar hoodie?',
+          a: 'You can put text, graphics, logos, symbols or drawings on your hoodie. Upload one PNG, JPG or WEBP image up to 12 MB, and add placement notes if you need.',
+        },
+        {
+          q: 'What sizes and quantities can I order from Athar?',
+          a: 'Athar hoodies come in sizes S, M, L, XL and XXL. You can order 1 to 50 hoodies in one order.',
+        },
+        {
+          q: 'How much does an Athar custom hoodie cost?',
+          a: 'The price depends on the design and quantity. Send your order on WhatsApp and Athar will confirm the price and delivery details with you.',
+        },
+      ],
+    },
     footer: {
+      navAria: 'Footer navigation',
       eyebrow: 'Your turn',
       title: ['Your piece is', 'waiting.'],
       button: 'Start your piece',
@@ -178,7 +218,14 @@ export const translations = {
     },
   },
   ar: {
+    seo: {
+      title: 'أثر | ATHAR — هوديات مخصصة في دمشق، سوريا',
+      description: 'أثر | ATHAR يصنع هوديات مخصصة في دمشق، سوريا. اختر من 27 لوناً، أضف تصميمك، واطلب عبر واتساب. المقاسات S إلى XXL.',
+      ogTitle: 'أثر | ATHAR — قطعتك، قصتك.',
+      ogDescription: 'هوديات مخصصة، مصنوعة لتكون لك في دمشق. اختر من 27 لوناً، أضف تصميمك، واطلب عبر واتساب.',
+    },
     nav: {
+      mainAria: 'التنقل الرئيسي',
       links: [
         { label: 'الحرفة', href: '#craft' },
         { label: 'كيف يعمل', href: '#process' },
@@ -335,7 +382,40 @@ export const translations = {
       },
       skip: 'انتقل إلى استوديو الطلب',
     },
+    faq: {
+      eyebrow: 'أسئلة',
+      note: 'أجوبة مباشرة',
+      title: 'كل ما تحتاج معرفته.',
+      intro: 'أجوبة سريعة عن الطلب والألوان والتصاميم والمقاسات والتوصيل من أثر في دمشق.',
+      items: [
+        {
+          q: 'كيف أطلب هودي مخصصاً من أثر؟',
+          a: 'اختر لوناً من 27 لوناً في استوديو الطلب، وارفع تصميمك، وأدخل اسمك ورقم واتساب والمقاس، ثم راجع طلبك وأرسله إلى أثر على واتساب. إذا لم يكن لديك تصميم، يمكنك الطلب بشعار أثر بدلاً منه.',
+        },
+        {
+          q: 'أين يصنع أثر الهوديات ويوصلها؟',
+          a: 'يوجد أثر في دمشق، سوريا. يُصنع كل هودي حسب الطلب في دمشق، ونرتّب التوصيل معك عبر واتساب.',
+        },
+        {
+          q: 'كم عدد ألوان الهودي المتوفرة لدى أثر؟',
+          a: 'يوفر أثر 27 لوناً للهودي، من العاجي والرمادي الضبابي إلى الكحلي الداكن والنبيذي والخوخي والزمردي. كل الألوان ظاهرة في استوديو الطلب.',
+        },
+        {
+          q: 'ما التصاميم التي يمكنني وضعها على هودي أثر؟',
+          a: 'يمكنك وضع نصوص أو رسومات أو شعارات أو رموز أو رسوم يدوية على هوديك. ارفع صورة واحدة بصيغة PNG أو JPG أو WEBP بحجم أقصى 12 ميغابايت، وأضف ملاحظات الموضع إذا أردت.',
+        },
+        {
+          q: 'ما المقاسات والكميات التي يمكنني طلبها من أثر؟',
+          a: 'تتوفر هوديات أثر بمقاسات S وM وL وXL وXXL. يمكنك طلب من هودي واحد إلى 50 هودي في الطلب نفسه.',
+        },
+        {
+          q: 'كم يكلف الهودي المخصص من أثر؟',
+          a: 'يعتمد السعر على التصميم والكمية. أرسل طلبك عبر واتساب وسيؤكد لك أثر السعر وتفاصيل التوصيل.',
+        },
+      ],
+    },
     footer: {
+      navAria: 'التنقل في التذييل',
       eyebrow: 'دورك',
       title: ['قطعتك', 'في انتظارك.'],
       button: 'ابدأ قطعتك',

@@ -37,7 +37,7 @@ export default function Footer() {
 
           <div className="footer__col">
             <p className="footer__label">{t('footer.explore')}</p>
-            <nav className="footer__links" aria-label="Footer navigation">
+            <nav className="footer__links" aria-label={t('footer.navAria')}>
               {quickLinks.map((label, index) => {
                 const hrefs = ['#craft', '#process', '#order', '#instagram'];
                 return (

@@ -48,7 +48,7 @@ export default function Nav() {
           </span>
         </a>
 
-        <nav className="nav__links" aria-label="Main navigation">
+        <nav className="nav__links" aria-label={t('nav.mainAria')}>
           {links.map((link) => (
             <a key={link.href} href={link.href} className="nav__link">
               {link.label}
@@ -89,7 +89,7 @@ export default function Nav() {
           >
             <div className="mobile-menu__inner">
               <p className="eyebrow eyebrow--gold">ATHAR · أثر</p>
-              <nav className="mobile-menu__links" aria-label="Mobile navigation">
+              <nav className="mobile-menu__links" aria-label={t('nav.mainAria')}>
                 {links.map((link) => (
                   <motion.a
                     key={link.href}

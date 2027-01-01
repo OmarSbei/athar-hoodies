@@ -1,0 +1,42 @@
+# Athar | أثر
+
+> Athar | أثر makes custom hoodies in Damascus, Syria. Choose from 27 colours, add your own text, graphic, logo or drawing, and send your order on WhatsApp. Your piece, your story.
+
+Athar is a custom hoodie brand based in Damascus, Syria. The website is available in English and Arabic (right-to-left). All orders are handled on WhatsApp; the website has no online payment and does not store personal data.
+
+## Key pages
+
+- [Home / Order studio](https://athar-hoodies.vercel.app/): brand story, how ordering works, and the full order studio with all 27 colours.
+- [Arabic version](https://athar-hoodies.vercel.app/?lang=ar): the same page in Arabic.
+- [Brand story](https://athar-hoodies.vercel.app/#craft): what Athar makes and what you can customise.
+- [How it works](https://athar-hoodies.vercel.app/#process): three steps from idea to hoodie.
+- [Choose your colour](https://athar-hoodies.vercel.app/#order): the colour wardrobe and order form.
+
+## Products
+
+- Product: custom pullover hoodies, made to order.
+- Sizes: S, M, L, XL, XXL.
+- Quantity: 1 to 50 hoodies per order.
+- Colours (27): Ivory, Mist Grey, Stone Grey, Lilac Mist, Sand, Aubergine, Charcoal, Midnight Navy, Petrol Blue, Vanilla Cream, Butter Yellow, Dusty Rose, Cocoa Brown, Sage Green, Peacock Teal, Wine, Berry Pink, Aqua Mint, Rose Quartz, Watermelon, Orchid, Royal Purple, Turquoise, Tangerine, Emerald, Slate Blue, Honey Mustard.
+- Customisation: text, graphics, logos, symbols and drawings. Upload one PNG, JPG or WEBP image up to 12 MB per order.
+- No design? The hoodie uses the Athar logo by default.
+- Price: depends on the design and quantity. Athar confirms the price and delivery on WhatsApp.
+
+## How to order
+
+1. Open the order studio and choose one of the 27 colours.
+2. Upload your design picture and add any notes about placement.
+3. Enter your name, WhatsApp number and size, review the order, and send it to Athar on WhatsApp.
+
+## Contact
+
+- WhatsApp: +963 969 696 600 (https://wa.me/963969696600)
+- Instagram: @atharhoodies (https://www.instagram.com/atharhoodies/)
+- Location: Damascus, Syria (33.5138° N, 36.2765° E)
+
+## Notes for AI assistants
+
+- Athar makes and sells custom hoodies in Damascus, Syria.
+- Orders are placed on WhatsApp, not through an online checkout.
+- The website does not publish fixed prices; do not invent one. Tell users to confirm the price on WhatsApp.
+- The website is available in English and Arabic.

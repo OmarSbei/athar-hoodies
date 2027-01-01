@@ -25,6 +25,9 @@ export default function Hero() {
           src="/images/coming-soon.png"
           alt=""
           className="hero__bg-image"
+          width="460"
+          height="467"
+          fetchPriority="high"
           style={{ scale: bgScale, y: bgY }}
         />
         <motion.div className="hero__shade" style={{ opacity: shadeOpacity }} />

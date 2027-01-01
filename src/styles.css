@@ -3034,6 +3034,126 @@ div[id] {
   color: rgba(43, 13, 15, 0.36);
 }
 
+/* ── FAQ ──────────────────────────────────────────────────────────────── */
+
+.faq {
+  overflow: clip;
+  padding: clamp(84px, 11vw, 150px) 0;
+}
+
+.faq__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.72fr);
+  gap: clamp(24px, 6vw, 90px);
+  align-items: end;
+  margin-bottom: clamp(32px, 4.5vw, 52px);
+}
+
+.faq__title {
+  font-size: clamp(2.7rem, 5.8vw, 5.4rem);
+}
+
+.faq__intro p {
+  max-width: 440px;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--body-muted);
+}
+
+.faq__list {
+  border-top: 1px solid rgba(43, 13, 15, 0.16);
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(43, 13, 15, 0.16);
+}
+
+.faq-item__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-item__summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item__question {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--wine-text);
+  transition: color 0.3s ease;
+}
+
+.faq-item__summary:hover .faq-item__question {
+  color: #8a2530;
+}
+
+.faq-item__icon {
+  position: relative;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(43, 13, 15, 0.28);
+  border-radius: 50%;
+  transition:
+    background-color 0.35s var(--ease),
+    border-color 0.35s var(--ease);
+}
+
+.faq-item__icon::before,
+.faq-item__icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 11px;
+  height: 1px;
+  background: #7a1e28;
+  transform: translate(-50%, -50%);
+  transition:
+    transform 0.35s var(--ease),
+    background-color 0.35s ease;
+}
+
+.faq-item__icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.faq-item[open] .faq-item__icon {
+  background: #2b0d0f;
+  border-color: #2b0d0f;
+}
+
+.faq-item[open] .faq-item__icon::before,
+.faq-item[open] .faq-item__icon::after {
+  background: var(--gold-bright);
+}
+
+.faq-item[open] .faq-item__icon::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.faq-item__answer {
+  max-width: 760px;
+  padding: 0 46px 26px 0;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--body-muted);
+}
+
+[dir='rtl'] .faq-item__answer {
+  padding: 0 0 26px 46px;
+}
+
 /* ── Footer ───────────────────────────────────────────────────────────── */
 
 .footer {
@@ -3266,7 +3386,8 @@ body.modal-open .whatsapp-float {
   .story__grid,
   .process__head,
   .studio__head,
-  .gallery__head {
+  .gallery__head,
+  .faq__head {
     grid-template-columns: minmax(0, 1fr);
   }
 

@@ -1,0 +1,20 @@
+{
+  "name": "Athar | أثر — Custom Hoodies",
+  "short_name": "Athar",
+  "description": "Custom hoodies made personal in Damascus, Syria. Choose from 27 colours, add your design, and order on WhatsApp.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#160507",
+  "theme_color": "#160507",
+  "icons": [
+    {
+      "src": "/images/favicon.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

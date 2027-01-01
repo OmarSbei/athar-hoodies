@@ -3,19 +3,70 @@ import { translations } from './i18n';
 
 const LanguageContext = createContext(null);
 
+const SITE_URL = 'https://athar-hoodies.vercel.app/';
+const ARABIC_URL = `${SITE_URL}?lang=ar`;
+
+function getInitialLang() {
+  try {
+    const param = new URLSearchParams(window.location.search).get('lang');
+    if (param === 'ar' || param === 'en') return param;
+  } catch {
+    /* ignore */
+  }
+  try {
+    const saved = localStorage.getItem('athar-lang');
+    if (saved === 'ar' || saved === 'en') return saved;
+  } catch {
+    /* ignore */
+  }
+  return 'en';
+}
+
+function setMeta(selector, value) {
+  const element = document.head.querySelector(selector);
+  if (element && value) element.setAttribute('content', value);
+}
+
 export function LanguageProvider({ children }) {
-  const [lang, setLang] = useState(() => {
-    try {
-      return localStorage.getItem('athar-lang') || 'en';
-    } catch {
-      return 'en';
-    }
-  });
+  const [lang, setLang] = useState(getInitialLang);
 
   useEffect(() => {
     const isArabic = lang === 'ar';
-    document.documentElement.lang = isArabic ? 'ar' : 'en';
-    document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+    const html = document.documentElement;
+    html.lang = isArabic ? 'ar' : 'en';
+    html.dir = isArabic ? 'rtl' : 'ltr';
+
+    const seo = translations[lang].seo;
+    const pageUrl = isArabic ? ARABIC_URL : SITE_URL;
+
+    document.title = seo.title;
+    setMeta('meta[name="description"]', seo.description);
+    setMeta('meta[property="og:title"]', seo.ogTitle);
+    setMeta('meta[property="og:description"]', seo.ogDescription);
+    setMeta('meta[property="og:url"]', pageUrl);
+    setMeta('meta[property="og:locale"]', isArabic ? 'ar_AR' : 'en_US');
+    setMeta('meta[property="og:locale:alternate"]', isArabic ? 'en_US' : 'ar_AR');
+    setMeta('meta[name="twitter:title"]', seo.ogTitle);
+    setMeta('meta[name="twitter:description"]', seo.ogDescription);
+
+    const canonical = document.head.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', pageUrl);
+
+    document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => {
+      const code = link.getAttribute('hreflang');
+      if (code === 'ar') link.setAttribute('href', ARABIC_URL);
+      else link.setAttribute('href', SITE_URL);
+    });
+
+    if (window.history.replaceState) {
+      const url = new URL(window.location.href);
+      if (isArabic) url.searchParams.set('lang', 'ar');
+      else url.searchParams.delete('lang');
+      const nextUrl = `${url.pathname}${url.search}${url.hash}`;
+      const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      if (nextUrl !== currentUrl) window.history.replaceState(null, '', nextUrl);
+    }
+
     try {
       localStorage.setItem('athar-lang', lang);
     } catch {
